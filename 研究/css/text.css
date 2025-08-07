@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  background-color: aliceblue;
+  text-align: center;
+}
+.fullbody{background-color: aliceblue;
+  text-align: center;}
+.myname {
+  text-align: center;
+  margin: 20px;
+}
+
+.raco {
+
+  text-align: center;
+}
+
+.table_box {
+  text-align: center;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  /* 高さも同じにして正方形にするのがポイント！ */
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+.box {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  /* 円形に表示 */
+}
+.link{
+  text-decoration: none;
+}
+
+.button {
+  margin: 20px;
+
+
+}
+
+
+ table, th, td {
+    border:solid #333 1px;
+      text-align: center;
+      padding: 10px;
+    }
+    table {
+      margin: auto;
+      width: 50%;
+    }
